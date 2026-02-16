@@ -1,0 +1,29 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.hero {
+    background: url('https://images.unsplash.com/photo-1466692476868-aef1dfb1e735') center/cover no-repeat;
+    height: 90vh;
+}
+
+h2 {
+    letter-spacing: 1px;
+}
+
+img {
+    transition: transform 0.4s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+.btn-warning {
+    background-color: #ffca28;
+    border: none;
+}
+
+footer {
+    font-size: 14px;
+}
